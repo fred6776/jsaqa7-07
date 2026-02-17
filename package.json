@@ -7,6 +7,7 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
+    "test": "npx cypress run --record --key 1aae76f5-80fb-4213-a63d-752d1c5d89ef",
     "test_mobile_chrome_headed": "cypress run --config-file cypress.config.mobile.js --browser chrome --headed",
     "test_chrome_headless": "cypress run --config-file cypress.config.js --browser chrome --headless",
     "test_mobile_edge_headed": "cypress run --config-file cypress.config.mobile.js --browser edge --headed",

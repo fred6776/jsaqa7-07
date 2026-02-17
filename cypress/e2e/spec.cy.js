@@ -19,7 +19,7 @@ describe("Idemvkino", () => {
 
   it("Should successfully enter", () => {
     cy.login(loginData.happyPath.username, loginData.happyPath.password);
-    cy.contains(loginData.happyPath.admin).should("be.visible");
+    cy.contains(loginData.happyPath.enter).should("be.visible");
   });
 
   it("Should unsuccessfully enter", () => {
@@ -27,7 +27,7 @@ describe("Idemvkino", () => {
     cy.contains(loginData.sadPath.enter).should("be.visible");
   });
 
-  it.only("Should movie booking", () => {
+  it("Should movie booking", () => {
     cy.login(loginData.happyPath.username, loginData.happyPath.password);
     cy.findFilm(selectors.film);
     cy.visit("/");
