@@ -1,0 +1,6 @@
+{
+  "film": "Сталкер",
+  "day": "[href='#']:nth-child(5)",
+  "freeSeat": ".buying-scheme__chair.buying-scheme__chair_standart:not(.buying-scheme__chair_taken)",
+  "ticketPurchased": "Вы выбрали билеты"
+}

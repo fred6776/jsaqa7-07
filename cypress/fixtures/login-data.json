@@ -1,0 +1,13 @@
+{
+  "siteName": "Идёмвкино",
+  "happyPath": {
+    "username": "qamid@qamid.ru",
+    "password": "qamid",
+    "enter": "Администраторррская"
+  },
+  "sadPath": {
+    "username": "qamid@qamid.com",
+    "password": "qamid",
+    "enter": "Ошибка авторизации"
+  }
+}

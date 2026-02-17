@@ -1,0 +1,18 @@
+{
+  "name": "jsaqa7-07",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test_mobile_chrome_headed": "cypress run --config-file cypress.config.mobile.js --browser chrome --headed",
+    "test_chrome_headless": "cypress run --config-file cypress.config.js --browser chrome --headless",
+    "test_mobile_edge_headed": "cypress run --config-file cypress.config.mobile.js --browser edge --headed",
+    "test_edge_headless": "cypress run --config-file cypress.config.js --browser edge --headless"
+  },
+  "devDependencies": {
+    "cypress": "^15.10.0"
+  }
+}
